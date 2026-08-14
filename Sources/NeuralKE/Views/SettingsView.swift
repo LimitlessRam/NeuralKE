@@ -144,7 +144,7 @@ struct SettingsView: View {
             }
 
             Section("Details") {
-                LabeledContent("Version", value: "1.0.0")
+                LabeledContent("Version", value: "0.1.0-beta")
                 LabeledContent("Platform", value: "macOS 14+ · Apple Silicon")
                 LabeledContent("Data location") {
                     Text(AppPaths.applicationSupport.path)
